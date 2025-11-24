@@ -10,7 +10,7 @@ File: config.py
 import os
 
 # Example: Use OpenWeatherMap (or any API with similar JSON)
-# Get an API key from https://openweathermap.org/ and set as env var OWM_API_KEY
+# Get an API key from and set as env var OWM_API_KEY
 OWM_API_KEY = os.getenv("OWM_API_KEY", "YOUR_API_KEY_HERE")
 DEFAULT_CITY = os.getenv("CITY", "Mumbai,IN")
 UPDATE_INTERVAL_SECONDS = 300  # polling interval (seconds). Adjust as needed.
